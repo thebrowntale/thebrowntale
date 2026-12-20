@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0B1F4D,50:1D4ED8,100:38BDF8&text=Heli%20Navadia&fontColor=ffffff&fontSize=58&fontAlignY=38&desc=B.Tech%20%E2%80%A2%20AI%20%26%20Machine%20Learning&descAlignY=60&descSize=20" alt="Heli Navadia banner" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0B1F4D,50:1D4ED8,100:38BDF8&text=Heli%20Navadia&fontColor=ffffff&fontSize=58&fontAlignY=38&desc=B.Tech%20%E2%80%A2%20AI%20and%20Machine%20Learning&descAlignY=60&descSize=20" alt="Heli Navadia banner" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=560&lines=Teaching+machines+to+learn.;Building+ideas+into+working+apps.;Curious+first.+Code+second." alt="Typing tagline"/>
 
